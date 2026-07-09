@@ -1,51 +1,67 @@
 # Tickit
 
-> 바탕화면 위에 붙이는 스티커 메모형 할 일 앱 — 가볍게 떠 있고, 마감일까지 챙겨줍니다.
+바탕화면에 붙여두는 스티커 형태의 할 일 앱입니다. Windows용이고, 반투명한 메모 창을 화면에 띄워두고 그때그때 할 일을 적습니다.
 
-Tickit은 화면 위에 항상 떠 있는 **반투명 스티커 메모**에 할 일을 적어 관리하는 Windows 데스크톱 앱입니다. 포스트잇처럼 자유롭게 배치하고, 마감일·완료 기록·검색까지 갖췄어요.
+이 저장소에는 설치 파일과 자동 업데이트용 메타데이터만 올립니다. 소스 코드는 비공개입니다.
 
-*이 저장소는 설치 파일과 자동 업데이트 메타데이터만 배포합니다. 소스 코드는 비공개 저장소에 있습니다.*
+## 설치
 
-## 다운로드 / 설치
+[Releases](https://github.com/duaghwns/Tickit-releases/releases/latest)에서 `Tickit-Setup-x.y.z.exe`를 받아 실행하면 됩니다. 코드 서명을 안 해서 SmartScreen 경고가 뜨는데, "추가 정보 → 실행"으로 넘기면 됩니다.
 
-1. **[최신 릴리즈](https://github.com/duaghwns/Tickit-releases/releases/latest)** 에서 `Tickit-Setup-x.y.z.exe` 를 내려받아 실행하세요.
-2. 코드 서명이 없어 설치 시 Windows SmartScreen 경고가 뜰 수 있어요 → **추가 정보 → 실행**.
-3. 설치하면 앱이 **시스템 트레이**에 상주합니다. 창의 ✕는 종료가 아니라 **숨기기**예요 (완전 종료는 트레이 아이콘 우클릭 → 종료).
+설치하면 트레이에 상주합니다. 창의 ✕는 종료가 아니라 숨기기예요. 완전히 끄려면 트레이 아이콘을 우클릭해서 종료를 누르세요.
 
-> **자동 업데이트** — 새 버전이 나오면 백그라운드로 받아두고, 다시 시작하면 설치됩니다. (설정 → 업데이트에서 상태 확인)
+업데이트는 자동입니다. 새 버전이 올라오면 백그라운드로 받아뒀다가 다시 켤 때 설치됩니다.
 
-## 주요 기능
+## 기능
 
-### 🪟 스티커 메모
-- 테두리 없는 반투명 스티커 창, 항상 위 고정, 메모별 색상(커스텀 색 포함)
-- 여러 메모를 자유롭게 배치·크기 조절하고 트레이에 상주
+- 반투명 스티커 창. 항상 위 고정, 메모별 색상, 자유롭게 배치하고 크기 조절.
+- 할 일은 노션처럼 빈 곳을 클릭해서 바로 적습니다. 하위 항목 최대 4단계, 드래그로 순서 변경, 다중 선택.
+- 메모끼리 잘라내기/복사/붙여넣기, 드래그로 옮기기, `Ctrl+Z`로 되돌리기.
+- 마감일은 항목을 우클릭해서 달력으로 잡거나, 그냥 줄 끝에 `내일`, `다음주 월요일`, `7/11`, `3일 뒤`, `월말` 처럼 적으면 알아서 인식합니다. D-Day로 보여주고, 지나면 빨갛게, 날짜 빠른 순으로 위에 정렬합니다.
+- 완료 기록은 캘린더(잔디 + 월간)에서 볼 수 있고 마감일도 같이 표시됩니다.
+- 완료 / 미완료 / 휴지통 관리. 휴지통은 30일 뒤 자동으로 비웁니다.
+- 메모 안에서 검색(`Ctrl+F`), 메모 목록에서 제목·내용 검색.
+- 메모 하단 바에 진척도, 뽀모도로, 시계 같은 걸 골라 표시. 새 메모 전역 단축키, 글꼴 색·크기, 시작 시 자동 실행도 있습니다.
 
-### ✅ 할 일 관리
-- 노션식 입력(빈 곳 클릭), 중첩 하위 할 일(최대 4단계), 드래그로 순서 변경
-- 다중 선택 · 메모 간 잘라내기/복사/붙여넣기 · 드래그로 다른 메모로 이동 · `Ctrl+Z` 되돌리기
-- 완료 시 아래로 정렬 / 완료 숨기기, 하위 항목은 상위가 끝나야 완료 처리
+## 데이터
 
-### 📅 마감일(기한)
-- 항목을 **우클릭 → 캘린더**로 마감일 지정, **D-Day** 표시(설정에서 날짜 표시로 전환 가능)
-- 입력 중 자연어로도 지정: `7/11`, `내일`, `다음주 월요일`, `3일 뒤`, `이번달 15일`, `월말` 등
-- 기한이 지나면 빨갛게 표시하고, 날짜 빠른 순으로 상단 정렬
-
-### 🔎 돌아보기 · 찾기
-- 완료 기록 캘린더(잔디 히트맵 + 월간 달력) — 마감일도 함께 표시
-- 완료 항목 / 미완료 항목 / 휴지통 관리 (휴지통 30일 자동 삭제)
-- 메모 안 검색(`Ctrl+F`), 메모 목록에서 제목·내용 검색
-
-### ⏱️ 그 외
-- 메모 하단 바: 진척도 그래프 / 오늘 완료·연속 / 뽀모도로 타이머 / 시계 / 완료 숨김 토글
-- 새 메모 전역 단축키, 글꼴 색·크기 설정, Windows 시작 시 자동 실행
-
-## 데이터 · 개인정보
-- 모든 데이터는 **내 PC에만 로컬로** 저장됩니다. 서버로 전송하지 않아요.
-- 업데이트/재설치 후에도 메모가 유지되도록 설치 경로와 무관한 위치에 보관합니다.
+전부 내 PC에만 로컬로 저장합니다. 서버로 보내는 건 없어요. 업데이트하거나 다시 설치해도 메모는 그대로 유지됩니다.
 
 ## 플랫폼
-- 현재 **Windows** 지원 · macOS 빌드 준비 중
+
+지금은 Windows만 됩니다. macOS는 작업 중입니다.
 
 ---
 
-문제 제보나 기능 요청은 [Issues](https://github.com/duaghwns/Tickit-releases/issues)에 남겨주세요.
+# Tickit (English)
+
+A sticky-note style to-do app for Windows. It keeps translucent note windows floating on your desktop so you can jot tasks down as they come up.
+
+This repo only hosts the installers and auto-update metadata. The source code is private.
+
+## Install
+
+Download `Tickit-Setup-x.y.z.exe` from the [latest release](https://github.com/duaghwns/Tickit-releases/releases/latest) and run it. It isn't code-signed, so Windows SmartScreen will complain — click "More info → Run anyway".
+
+The app runs from the system tray. The ✕ on a note hides it instead of quitting; to quit for good, right-click the tray icon and choose Quit.
+
+Updates are automatic: new versions download in the background and install on the next restart.
+
+## Features
+
+- Translucent sticky windows — always on top, per-note colors, placed and resized however you like.
+- Notion-style entry: click empty space and start typing. Nested subtasks (up to 4 levels), drag to reorder, multi-select.
+- Cut/copy/paste tasks between notes, drag them across windows, `Ctrl+Z` to undo.
+- Deadlines: right-click a task to pick a date, or type one at the end of the line — numbers like `7/11` or Korean phrases like `내일`, `다음주 월요일`, `월말`. Shown as a D-day countdown, turns red once overdue, and sorts to the top by date.
+- A calendar view (contribution-style heatmap plus a monthly grid) for completed items, with deadlines marked too.
+- Done / not-done / trash management. Trash empties itself after 30 days.
+- In-note search (`Ctrl+F`) and search across the note list by title and content.
+- A footer bar you can set to progress, a pomodoro timer, a clock, and more — plus a global shortcut for new notes, font color/size, and launch on startup.
+
+## Data
+
+Everything stays local on your machine; nothing is sent to a server. Your notes survive updates and reinstalls.
+
+## Platform
+
+Windows for now. macOS is in progress.
